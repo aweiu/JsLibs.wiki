@@ -27,8 +27,13 @@
                     "pageSize":"pageSize=10", //每页数据条数键值对配置。键对应服务器提交参数中的每页条数键名，值用于设置每页的数据条数
                     "data":[*fucs //目标表格从左至右单元格的解析方法],
                     //所有行绘制完毕的回调 效果同 tablePage.onFinish=function(data){}
-                    "onfinish":function(data){
-                        //rs:该分页所有返回数据
+                    "onfinish":function(data,addition){
+                        //data:该分页所有返回数据
+                        //addition:其它数据({
+                                baseJson:完整返回数据
+                                rows:当前行
+                                columns:当前列
+                          })
                     }
                 }
 ``` 
