@@ -1,4 +1,4 @@
-### 说明:基于calendar.js封装而成，用于日期选择
+### 说明:基于[calendar.js](https://github.com/yscoder/Calendar)封装而成，用于日期选择
 ### 改变内容:
 1. 优化原有calendar.css，减少对其它节点样式的影响
 2. 可批量绑定输入框，并自动创建wrapper
